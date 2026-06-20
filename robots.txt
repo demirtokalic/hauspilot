@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://DEIN-GITHUB-USERNAME.github.io/hauspilot/sitemap.xml
